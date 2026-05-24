@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kora-kozim - Styling Ko'zoynaklar</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9f9f9; color: #333; }
+    header { background: #000; color: white; padding: 1rem; text-align: center; }
+    .hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://source.unsplash.com/1600x900/?sunglasses') center/cover; color: white; text-align: center; padding: 100px 20px; }
+    .hero h1 { font-size: 3rem; }
+    .products { padding: 40px 20px; max-width: 1200px; margin: 0 auto; }
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .product { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); text-align: center; padding: 15px; }
+    .product img { width: 100%; height: 200px; object-fit: cover; }
+    .price { font-size: 1.3rem; color: #e91e63; font-weight: bold; }
+    footer { background: #000; color: white; text-align: center; padding: 30px; margin-top: 50px; }
+    button { background: #e91e63; color: white; border: none; padding: 12px 25px; border-radius: 5px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Kora-kozim</h2>
+    <p>Stil va himoya bir joyda</p>
+  </header>
+
+  <section class="hero">
+    <h1>Trenddagi Ko'zoynaklar</h1>
+    <p>O'zingizni alohida his qiling</p>
+    <button onclick="alert('Sotib olish bo‘limi tez orada qo‘shiladi!')">Hoziroq sotib oling</button>
+  </section>
+
+  <section class="products">
+    <h2 style="text-align:center; margin-bottom:30px;">Bizning Mahsulotlar</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="https://source.unsplash.com/300x200/?sunglasses" alt="Qora ko'zoynak">
+        <h3>Classic Black</h3>
+        <p class="price">149 000 so‘m</p>
+        <button>Savatga qo'shish</button>
+      </div>
+      <div class="product">
+        <img src="https://source.unsplash.com/300x200/?glasses" alt="Quyosh ko'zoynagi">
+        <h3>Aviator Gold</h3>
+        <p class="price">189 000 so‘m</p>
+        <button>Savatga qo'shish</button>
+      </div>
+      <div class="product">
+        <img src="https://source.unsplash.com/300x200/?eyewear" alt="Zamonaviy model">
+        <h3>Modern Square</h3>
+        <p class="price">169 000 so‘m</p>
+        <button>Savatga qo'shish</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Kora-kozim</strong> © 2026</p>
+    <p>📍 Toshkent • 📞 +998 XX XXX XX XX</p>
+    <p>Tez orada to‘liq onlayn do‘kon bo‘lamiz!</p>
+  </footer>
+
+</body>
+</html>
